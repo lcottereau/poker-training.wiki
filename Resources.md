@@ -1,0 +1,5 @@
+* [Texas Hold'em 7 card evaluator](http://specialk-coding.blogspot.fr/2010/04/texas-holdem-7-card-evaluator_23.html)
+* [Cactus Kev's Poker Hand evaluator](http://www.suffecool.net/poker/evaluator.html)
+* [Five Card Poker hands](http://www.suffecool.net/poker/7462.html)
+* [Poker Probabilities (Texas Hold'em) sur Wikipedia](https://en.wikipedia.org/wiki/Poker_probability_%28Texas_hold_%27em%29)
+* [Poker Odds for Dummies](http://www.cardschat.com/odds-for-dummies.php)
